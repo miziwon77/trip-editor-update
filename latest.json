@@ -1,11 +1,17 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "notes": [
-    "이제 업데이트할 때 바뀐 부분만 받아서 몇 초면 끝나요"
+    "영상 길이를 짧은 영상, 기본, 긴 영상 가운데 고를 수 있어요. 누르면 그 길이로 바로 틀어 줘요"
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
     "sha256": "9ec716712f567e5259d3dec7cb138352c122dd8666423daef431d17fbd326e51",
     "size": 154150523
+  },
+  "code": {
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.2.0.zip",
+    "sha256": "25efcc73a9d954660879732839e10453d660667db2586eead1205678c750600a",
+    "size": 85722,
+    "base": "1.1.0"
   }
 }
