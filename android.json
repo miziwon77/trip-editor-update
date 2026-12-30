@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "notes": [
+    "첫 안드로이드 버전이에요"
+  ],
+  "apk": {
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.0.0.apk",
+    "sha256": "e30e38262b18bb06842a73cecd50db2fbb59a0fdd035824c5be8dfd710025c85",
+    "size": 92524308
+  }
+}
