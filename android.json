@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "notes": [
-    "태블릿과 휴대폰을 돌리면 화면도 가로세로로 바뀌어요"
+    "영상 길이를 짧은 영상, 기본, 긴 영상 가운데 고를 수 있어요. 누르면 그 길이로 바로 틀어요"
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.0.1.apk",
-    "sha256": "3ef48cbc3ccacb4a0fa79938e9ebcf24f79e3c27b67ba5b42a305d49f6bdfa9d",
-    "size": 92534548
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.1.0.apk",
+    "sha256": "fe080f7edaa1efc93a180a49af1c3cffac727451dc4b90feac5fe6e3c2b93ed5",
+    "size": 92557568
   }
 }
