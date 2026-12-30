@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "notes": [
-    "첫 안드로이드 버전이에요"
+    "태블릿과 휴대폰을 돌리면 화면도 가로세로로 바뀌어요"
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.0.0.apk",
-    "sha256": "e30e38262b18bb06842a73cecd50db2fbb59a0fdd035824c5be8dfd710025c85",
-    "size": 92524308
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.0.1.apk",
+    "sha256": "3ef48cbc3ccacb4a0fa79938e9ebcf24f79e3c27b67ba5b42a305d49f6bdfa9d",
+    "size": 92534548
   }
 }
