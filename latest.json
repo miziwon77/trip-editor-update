@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "notes": [
-    "처음 나온 설치 버전이에요"
+    "이제 업데이트할 때 바뀐 부분만 받아서 몇 초면 끝나요"
   ],
   "setup": {
-    "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.0.0/TripEditor-Setup-1.0.0.exe",
-    "sha256": "5d085e2d58fac878c5a3e3cc95ebf695bae903151f8410e03c958fa491908eca",
-    "size": 154027679
+    "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
+    "sha256": "9ec716712f567e5259d3dec7cb138352c122dd8666423daef431d17fbd326e51",
+    "size": 154150523
   }
 }
