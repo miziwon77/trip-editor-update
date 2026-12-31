@@ -1,8 +1,10 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "notes": [
-    "새 영상마다 분위기와 길이에 맞는 음악을 추천해요. 고르기 창에서 들어 보고 여러 곡을 고를 수 있어요",
-    "음악이 바뀔 때 두 곡이 겹치며 자연스럽게 넘어가요. 컷과 분위기가 바뀌는 때에 맞춰요"
+    "컷 길이가 장면마다 달라지고, 좋은 장면 몇 곳은 10초 넘게 보여 줘요",
+    "오래 찍은 영상에서 장면을 더 골라요",
+    "현장 소리 없이 음악만 들려주기를 고를 수 있어요",
+    "화면이 어두워지는 전환은 가장 큰 곳 두 번까지만 나와요"
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -10,9 +12,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.4.0.zip",
-    "sha256": "52a3093a2dbcdbe3c59782d02f8da92216b8f0f8669c3e37ad3c778b12d369e6",
-    "size": 112012,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.5.0.zip",
+    "sha256": "3ed4dbccccec1129d272f320a38d18e1f3c29d89b9832aeb5bdd9d94ab0d172a",
+    "size": 114244,
     "base": "1.1.0"
   }
 }
