@@ -1,11 +1,13 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "notes": [
-    "영상 길이를 짧은 영상, 기본, 긴 영상 가운데 고를 수 있어요. 누르면 그 길이로 바로 틀어요"
+    "여행을 찍은 순서대로 처음부터 끝까지 빠짐없이 이어 줘요",
+    "컷 길이가 상황에 맞게 달라져요. 움직이거나 웃는 장면은 길게 보여 줘요",
+    "묻힌 말소리는 줄이고, 자막은 다음 장면까지 이어져요. 전에 만든 여행은 그대로이고, 새로 만드는 여행부터 달라져요"
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.1.0.apk",
-    "sha256": "fe080f7edaa1efc93a180a49af1c3cffac727451dc4b90feac5fe6e3c2b93ed5",
-    "size": 92557568
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.2.0.apk",
+    "sha256": "87c33f3b86c949c6cf459d71aeaf59c22383a65d7d776555aee868dd3cce19b6",
+    "size": 92576716
   }
 }
