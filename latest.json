@@ -1,7 +1,9 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "notes": [
-    "영상 길이를 짧은 영상, 기본, 긴 영상 가운데 고를 수 있어요. 누르면 그 길이로 바로 틀어 줘요"
+    "여행을 찍은 순서대로 처음부터 끝까지 빠짐없이 이어 줘요",
+    "컷 길이가 상황에 맞게 달라져요. 움직이거나 웃는 장면은 길게 보여 줘요",
+    "묻힌 말소리는 줄이고, 자막은 다음 장면까지 이어져요. 전에 만든 여행에 쓰려면 '처음부터 다시 만들기'를 눌러 주세요"
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -9,9 +11,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.2.0.zip",
-    "sha256": "25efcc73a9d954660879732839e10453d660667db2586eead1205678c750600a",
-    "size": 85722,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.3.0.zip",
+    "sha256": "2effd92b0072c5a1ba9ab9cf01574e0be4d022f452d366b222bd6790004d1278",
+    "size": 90155,
     "base": "1.1.0"
   }
 }
