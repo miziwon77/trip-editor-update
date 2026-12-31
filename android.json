@@ -1,13 +1,11 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "notes": [
-    "여행을 찍은 순서대로 처음부터 끝까지 빠짐없이 이어 줘요",
-    "컷 길이가 상황에 맞게 달라져요. 움직이거나 웃는 장면은 길게 보여 줘요",
-    "묻힌 말소리는 줄이고, 자막은 다음 장면까지 이어져요. 전에 만든 여행은 그대로이고, 새로 만드는 여행부터 달라져요"
+    "새 버전이 나오면 기다리지 않고 바로 알려 줘요. 켜 둔 동안에도 알려 줘요"
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.2.0.apk",
-    "sha256": "87c33f3b86c949c6cf459d71aeaf59c22383a65d7d776555aee868dd3cce19b6",
-    "size": 92576716
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.2.1.apk",
+    "sha256": "ac24cb153034edc81fb2042e230404904db792150b88098bd074efab3f3eb3f9",
+    "size": 92578960
   }
 }
