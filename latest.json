@@ -1,11 +1,10 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "notes": [
-    "전체 미리보기에서 배경음악이 안 나오던 문제를 고쳤어요",
-    "컷 편집 메뉴를 보기 쉽게 다시 짜고, 지금 쓰는 장면과 컷 번호를 보여 줘요",
-    "배달의민족, 카카오, 라인 등 자막 글꼴 13가지를 고를 수 있어요",
-    "길이 막대와 끌어서 옮기기를 고치고, 확대한 화면을 마우스로 옮길 수 있어요",
-    "전체 미리보기를 16대 9로 맞추고, 장소 이름 목록과 날짜 자막을 없앴어요"
+    "길이 막대를 끌고 놓을 때 손잡이가 튕기던 문제를 고쳤어요",
+    "컷을 고치는 동안 미리보기를 다시 만들지 않고 바로 보여 줘요",
+    "장면 바꾸기에서 그 컷이 나온 영상 파일의 장면만 보여 줘요",
+    "작은 그림에서 산과 사람 모양 표시를 뺐어요"
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -13,9 +12,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.8.0.zip",
-    "sha256": "abb32c1db33bc380df09bcb440483ca52543e0cf5cff10c968a10f101967cda4",
-    "size": 173102,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.8.1.zip",
+    "sha256": "3d5c977979c9d12c3bca85f852df31e79385577d0ba8b14556a8bd0f63696cd9",
+    "size": 174046,
     "base": "1.1.0"
   }
 }
