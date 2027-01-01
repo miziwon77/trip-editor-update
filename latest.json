@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "notes": [
-    "한 화면에서 보고 고쳐요. 컷을 누르면 미리보기 밑에 길이와 속도가, 오른쪽에 그 컷의 메뉴가 바로 나와요. 바꿀 장면과 컷 그림도 커졌어요."
+    "컷을 끝까지 재생하면 재생 막대도 끝까지 가요."
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -9,9 +9,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.9.0.zip",
-    "sha256": "ecf4ea09be75cf093a6147777d30a4aa1483938eb22c641321617f17a8a2c4e0",
-    "size": 176413,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.9.1.zip",
+    "sha256": "dae3a5bd2086331e76d03bbe9db07612cdfe3b543ed01f3c87c2f5c54b27139d",
+    "size": 176479,
     "base": "1.1.0"
   }
 }
