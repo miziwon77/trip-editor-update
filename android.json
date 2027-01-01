@@ -1,13 +1,15 @@
 {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "notes": [
-    "가로 화면에서 영상이 더 크게 나와요",
-    "컷을 고치는 동안에는 맨 윗줄을 숨기고 화면을 더 넓게 써요",
-    "편집 종료 단추가 커지고 눈에 잘 띄어요"
+    "색 칸에 색감(LUT) 14가지가 생겼어요. 가지고 있는 .cube 파일도 불러올 수 있어요",
+    "칸마다 원래대로 단추가 생겼고, 막대를 두 번 누르면 처음 값으로 돌아가요",
+    "미리보기의 자막을 손가락으로 끌어 원하는 자리에 놓을 수 있어요",
+    "장면과 자막 칸을 하나로 합치고, 화면을 더 넓게 써요",
+    "업데이트가 얼마나 됐는지 보여 주고, 설치가 끝나면 다시 열기 쉬워졌어요"
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.4.1.apk",
-    "sha256": "dd3cf06309ce0a7adf9f8228f1c0e4eafe5dc98bf30c89eb5cff3184847c61f5",
-    "size": 93140986
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.5.0.apk",
+    "sha256": "c50819c7a88b2d13d3acef5cfb48e132b22ceb6a71ed139158f9aacf3436fe7b",
+    "size": 93402779
   }
 }
