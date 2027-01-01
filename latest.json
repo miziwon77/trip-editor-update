@@ -1,8 +1,9 @@
 {
-  "version": "1.5.2",
+  "version": "1.6.0",
   "notes": [
-    "\"이어서 하기\"에서 여행을 지울 수 있어요. 카드의 X를 누르고 지울 파일을 고르면 휴지통으로 가요",
-    "원본 영상은 지우지 않아요"
+    "완성본 컷을 누르면 컷 편집 화면으로 바뀌어요. 재생하면 그 컷만 나와요",
+    "컷마다 밝기, 대비, 어두운 곳, 색 진하기, 색 온도를 고칠 수 있어요",
+    "재생 중에 컷을 누르면 첫 컷이 엉뚱하게 바뀌던 오류와, 컷을 고친 뒤 미리보기가 끊기던 문제를 고쳤어요"
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -10,9 +11,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.5.2.zip",
-    "sha256": "31ed23cf2c89ccea731c2abd26527d7d5864a52c2067a0cf272eacd8bebf8b81",
-    "size": 124060,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.6.0.zip",
+    "sha256": "92c858eb33ca44c00802ba0acb7554cbd63fad6ebbaa8eab1b0efa779e32fb6f",
+    "size": 130727,
     "base": "1.1.0"
   }
 }
