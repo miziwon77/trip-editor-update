@@ -1,12 +1,13 @@
 {
-  "version": "1.3.2",
+  "version": "1.4.0",
   "notes": [
-    "영상을 분석할 때 사람을 더 빨리 찾아요",
-    "흔들린 장면을 더 잘 걸러요"
+    "컷을 한 번 누르면 같은 화면에서 바로 고쳐요: 장면, 길이와 속도, 자막, 화면, 색, 소리",
+    "휴대폰과 태블릿의 가로세로 화면에 맞췄어요",
+    "자막 글꼴을 고를 수 있고, 고친 것이 바로 보여요"
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.3.2.apk",
-    "sha256": "263dca3b9c74a1d5a049b4de7ffc5838b95737952baee87857f2cd37248cf4a1",
-    "size": 92722211
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.4.0.apk",
+    "sha256": "c4a59bbd63b98526fd3df5c14329ecbba9a0a79ddb41b55c1589942511fee4a3",
+    "size": 93140938
   }
 }
