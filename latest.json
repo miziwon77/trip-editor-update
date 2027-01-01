@@ -1,7 +1,7 @@
 {
-  "version": "1.8.2",
+  "version": "1.8.3",
   "notes": [
-    "빠르게·느리게 바꾼 컷이 고른 속도대로 나와요. 길이와 속도를 장면 바로 아래에서 고쳐요. 컷 편집 화면을 더 넓게 써요."
+    "완성본 컷을 한 번 누르면 그 컷부터 보여 주고, 두 번 누르면 편집 화면이 열려요. 시작 제목을 오른쪽 메뉴 맨 위에서 고쳐요."
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -9,9 +9,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.8.2.zip",
-    "sha256": "4effb6595330ca3c5bf9d800ac0c4359d2fcfd36aa6952e6380b951d58009205",
-    "size": 174643,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.8.3.zip",
+    "sha256": "b8764dd6b0be89c3394d3d88a685ef6ed9bb8cea8ce4aea89039586db02ef609",
+    "size": 174872,
     "base": "1.1.0"
   }
 }
