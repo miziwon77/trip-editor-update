@@ -1,10 +1,7 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "notes": [
-    "컷 길이가 장면마다 달라지고, 좋은 장면 몇 곳은 10초 넘게 보여 줘요",
-    "오래 찍은 영상에서 장면을 더 골라요",
-    "현장 소리 없이 음악만 들려주기를 고를 수 있어요",
-    "화면이 어두워지는 전환은 가장 큰 곳 두 번까지만 나와요"
+    "영상을 처음 분석하는 시간을 줄였어요 (하드디스크에 둔 영상에서 특히)"
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -12,9 +9,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.5.0.zip",
-    "sha256": "3ed4dbccccec1129d272f320a38d18e1f3c29d89b9832aeb5bdd9d94ab0d172a",
-    "size": 114244,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.5.1.zip",
+    "sha256": "b780c3cb27b6f7fea8180efa50ffbf3da56ebe63e21eefdaa5cf39c9089fbeeb",
+    "size": 120089,
     "base": "1.1.0"
   }
 }
