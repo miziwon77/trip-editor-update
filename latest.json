@@ -1,7 +1,8 @@
 {
-  "version": "1.9.3",
+  "version": "1.9.4",
   "notes": [
-    "영상이 나오는 왼쪽을 더 크게 했어요. 영상과 메뉴가 6대 4예요."
+    "컷을 고치는 동안 맨 윗줄(처음으로, 내보내기)이 없어지고 영상이 더 커져요.",
+    "전체 설정 단추를 크고 눈에 띄는 편집 종료 단추로 바꿨어요."
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -9,9 +10,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.9.3.zip",
-    "sha256": "5e9ff1b82a19841994bca42fd80ed9fd6d3f29571174cf1aa5700a8af8c28ad5",
-    "size": 180712,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.9.4.zip",
+    "sha256": "7bc9178dbbc9e96c57409dbc845a99d26c7be92825d8392b0b7edbb1d26d2c71",
+    "size": 181180,
     "base": "1.1.0"
   }
 }
