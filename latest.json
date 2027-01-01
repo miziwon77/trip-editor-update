@@ -1,8 +1,9 @@
 {
-  "version": "1.9.4",
+  "version": "1.10.0",
   "notes": [
-    "컷을 고치는 동안 맨 윗줄(처음으로, 내보내기)이 없어지고 영상이 더 커져요.",
-    "전체 설정 단추를 크고 눈에 띄는 편집 종료 단추로 바꿨어요."
+    "색 칸에 색감(LUT) 14가지가 생겼어요. 가지고 있는 .cube 파일도 불러올 수 있어요.",
+    "칸마다 원래대로 단추가 생겼고, 막대를 두 번 누르면 처음 값으로 돌아가요.",
+    "미리보기의 자막을 마우스로 끌어 원하는 자리에 놓을 수 있어요."
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -10,9 +11,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.9.4.zip",
-    "sha256": "7bc9178dbbc9e96c57409dbc845a99d26c7be92825d8392b0b7edbb1d26d2c71",
-    "size": 181180,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.10.0.zip",
+    "sha256": "3d2189298f5c9ee242f6cc2f6b96e25242bdafaf38d412b6b570e78b8bdef270",
+    "size": 362267,
     "base": "1.1.0"
   }
 }
