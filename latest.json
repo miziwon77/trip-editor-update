@@ -1,9 +1,9 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "notes": [
-    "완성본 컷을 누르면 컷 편집 화면으로 바뀌어요. 재생하면 그 컷만 나와요",
-    "컷마다 밝기, 대비, 어두운 곳, 색 진하기, 색 온도를 고칠 수 있어요",
-    "재생 중에 컷을 누르면 첫 컷이 엉뚱하게 바뀌던 오류와, 컷을 고친 뒤 미리보기가 끊기던 문제를 고쳤어요"
+    "컷 편집이 장면 바꾸기, 길이·속도, 화면, 색, 소리, 자막 칸으로 나뉘어요",
+    "컷을 둘로 나누고, 속도를 0.25배에서 4배까지 바꿀 수 있어요",
+    "화면 확대, 돌리기, 좌우 뒤집기와 컷마다 소리 크기, 자막 크기와 자리를 정할 수 있어요"
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -11,9 +11,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.6.0.zip",
-    "sha256": "92c858eb33ca44c00802ba0acb7554cbd63fad6ebbaa8eab1b0efa779e32fb6f",
-    "size": 130727,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.7.0.zip",
+    "sha256": "f0a169c886a717828743e14006a9228c4d27ee54c04f30572f8cf7778c97d74f",
+    "size": 135151,
     "base": "1.1.0"
   }
 }
