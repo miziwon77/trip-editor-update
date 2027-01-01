@@ -1,7 +1,8 @@
 {
-  "version": "1.9.1",
+  "version": "1.9.2",
   "notes": [
-    "컷을 끝까지 재생하면 재생 막대도 끝까지 가요."
+    "전체 재생이 끊기던 것을 고쳤어요. 컷을 열어 두어도 줄인 미리보기를 뒤에서 만들어 둬요.",
+    "고치는 컷도 가벼운 파일로 틀어서 매끄럽게 나와요."
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -9,9 +10,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.9.1.zip",
-    "sha256": "dae3a5bd2086331e76d03bbe9db07612cdfe3b543ed01f3c87c2f5c54b27139d",
-    "size": 176479,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.9.2.zip",
+    "sha256": "e39f218219deba8bfe69ad363d384594e89896a17125d1be1c7c3c80515d6534",
+    "size": 180475,
     "base": "1.1.0"
   }
 }
