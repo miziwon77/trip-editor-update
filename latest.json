@@ -1,7 +1,8 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "notes": [
-    "영상을 처음 분석하는 시간을 줄였어요 (하드디스크에 둔 영상에서 특히)"
+    "\"이어서 하기\"에서 여행을 지울 수 있어요. 카드의 X를 누르고 지울 파일을 고르면 휴지통으로 가요",
+    "원본 영상은 지우지 않아요"
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -9,9 +10,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.5.1.zip",
-    "sha256": "b780c3cb27b6f7fea8180efa50ffbf3da56ebe63e21eefdaa5cf39c9089fbeeb",
-    "size": 120089,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.5.2.zip",
+    "sha256": "31ed23cf2c89ccea731c2abd26527d7d5864a52c2067a0cf272eacd8bebf8b81",
+    "size": 124060,
     "base": "1.1.0"
   }
 }
