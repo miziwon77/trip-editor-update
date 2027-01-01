@@ -1,7 +1,7 @@
 {
-  "version": "1.8.4",
+  "version": "1.9.0",
   "notes": [
-    "고른 컷과 다른 장면이 보이던 문제를 고쳤어요. 시작과 끝을 0.1초씩 옮기고, 단추를 누르고 있으면 이어서 움직여요."
+    "한 화면에서 보고 고쳐요. 컷을 누르면 미리보기 밑에 길이와 속도가, 오른쪽에 그 컷의 메뉴가 바로 나와요. 바꿀 장면과 컷 그림도 커졌어요."
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -9,9 +9,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.8.4.zip",
-    "sha256": "e708041b2201a58e7fe102e3ddeab5cda3d98f93996eba61359aed0e048d2114",
-    "size": 176063,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.9.0.zip",
+    "sha256": "ecf4ea09be75cf093a6147777d30a4aa1483938eb22c641321617f17a8a2c4e0",
+    "size": 176413,
     "base": "1.1.0"
   }
 }
