@@ -1,9 +1,11 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "notes": [
-    "컷 편집이 장면 바꾸기, 길이·속도, 화면, 색, 소리, 자막 칸으로 나뉘어요",
-    "컷을 둘로 나누고, 속도를 0.25배에서 4배까지 바꿀 수 있어요",
-    "화면 확대, 돌리기, 좌우 뒤집기와 컷마다 소리 크기, 자막 크기와 자리를 정할 수 있어요"
+    "전체 미리보기에서 배경음악이 안 나오던 문제를 고쳤어요",
+    "컷 편집 메뉴를 보기 쉽게 다시 짜고, 지금 쓰는 장면과 컷 번호를 보여 줘요",
+    "배달의민족, 카카오, 라인 등 자막 글꼴 13가지를 고를 수 있어요",
+    "길이 막대와 끌어서 옮기기를 고치고, 확대한 화면을 마우스로 옮길 수 있어요",
+    "전체 미리보기를 16대 9로 맞추고, 장소 이름 목록과 날짜 자막을 없앴어요"
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -11,9 +13,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.7.0.zip",
-    "sha256": "f0a169c886a717828743e14006a9228c4d27ee54c04f30572f8cf7778c97d74f",
-    "size": 135151,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.8.0.zip",
+    "sha256": "abb32c1db33bc380df09bcb440483ca52543e0cf5cff10c968a10f101967cda4",
+    "size": 173102,
     "base": "1.1.0"
   }
 }
