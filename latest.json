@@ -1,7 +1,9 @@
 {
-  "version": "1.12.0",
+  "version": "1.13.0",
   "notes": [
-    "컷 메뉴의 \"장면·자막\" 칸에서 글꼴, 글자 크기, 원본 소리를 한 번에 고칠 수 있어요. 따로 있던 소리 칸은 없어졌어요."
+    "시작 제목은 \"제목 편집\"을 눌러 글꼴, 크기, 색, 배경을 바꿀 수 있어요. 기본 바탕이나 내 사진에 제목을 얹어 첫 컷으로 넣을 수도 있어요.",
+    "내 컴퓨터에 있는 음악을 배경음악으로 넣을 수 있어요.",
+    "음악 편집에서 곡마다 쓸 부분과 다음 곡으로 넘어가는 때를 정할 수 있어요."
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -9,9 +11,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.12.0.zip",
-    "sha256": "173afe2b3943c60bca3e1c5d12f6daa7ac986a3f9a2174f7819667b99ded759c",
-    "size": 366398,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.13.0.zip",
+    "sha256": "dbf177dbedd4d07334d673173c3c901e90ff02960587465462bdff59b87e6bee",
+    "size": 887980,
     "base": "1.1.0"
   }
 }
