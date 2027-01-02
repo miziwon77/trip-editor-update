@@ -1,15 +1,11 @@
 {
-  "version": "1.5.0",
+  "version": "1.11.0",
   "notes": [
-    "색 칸에 색감(LUT) 14가지가 생겼어요. 가지고 있는 .cube 파일도 불러올 수 있어요",
-    "칸마다 원래대로 단추가 생겼고, 막대를 두 번 누르면 처음 값으로 돌아가요",
-    "미리보기의 자막을 손가락으로 끌어 원하는 자리에 놓을 수 있어요",
-    "장면과 자막 칸을 하나로 합치고, 화면을 더 넓게 써요",
-    "업데이트가 얼마나 됐는지 보여 주고, 설치가 끝나면 다시 열기 쉬워졌어요"
+    "글씨와 단추를 키우고, 컷을 빼면 바로 되돌릴 수 있어요. 이제 PC 편집기와 버전 번호가 같아요."
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.5.0.apk",
-    "sha256": "c50819c7a88b2d13d3acef5cfb48e132b22ceb6a71ed139158f9aacf3436fe7b",
-    "size": 93402779
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.11.0.apk",
+    "sha256": "dd7511f727a6ae273bb6969b9c8dbafe514e6a512f7ac6ed7806cd8462c6bde7",
+    "size": 93441043
   }
 }
