@@ -1,11 +1,11 @@
 {
-  "version": "1.11.0",
+  "version": "1.12.0",
   "notes": [
-    "글씨와 단추를 키우고, 컷을 빼면 바로 되돌릴 수 있어요. 이제 PC 편집기와 버전 번호가 같아요."
+    "컷 그림이 까맣게 오래 보이던 것을 고쳤어요. 장면·자막 칸에서 글꼴, 글자 크기, 원본 소리를 한 번에 고칠 수 있어요."
   ],
   "apk": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.11.0.apk",
-    "sha256": "dd7511f727a6ae273bb6969b9c8dbafe514e6a512f7ac6ed7806cd8462c6bde7",
-    "size": 93441043
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/android-files/TripEditor-1.12.0.apk",
+    "sha256": "f11b6e5ce9fa4c5fd2b4979615e4e9964ffe092fd1d3d918440755198541b527",
+    "size": 93456395
   }
 }
