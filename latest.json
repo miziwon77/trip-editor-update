@@ -1,7 +1,7 @@
 {
-  "version": "1.11.1",
+  "version": "1.12.0",
   "notes": [
-    "컷 메뉴의 \"장면·자막\", \"화면\" 같은 글씨가 다른 곳과 똑같이 또렷하게 보여요."
+    "컷 메뉴의 \"장면·자막\" 칸에서 글꼴, 글자 크기, 원본 소리를 한 번에 고칠 수 있어요. 따로 있던 소리 칸은 없어졌어요."
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -9,9 +9,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.11.1.zip",
-    "sha256": "359f15aed456a15d4caa7fdd0442297756d52ee10e4107c6a5b4291eefbd820d",
-    "size": 366196,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.12.0.zip",
+    "sha256": "173afe2b3943c60bca3e1c5d12f6daa7ac986a3f9a2174f7819667b99ded759c",
+    "size": 366398,
     "base": "1.1.0"
   }
 }
