@@ -1,9 +1,9 @@
 {
-  "version": "1.13.0",
+  "version": "1.14.0",
   "notes": [
-    "시작 제목은 \"제목 편집\"을 눌러 글꼴, 크기, 색, 배경을 바꿀 수 있어요. 기본 바탕이나 내 사진에 제목을 얹어 첫 컷으로 넣을 수도 있어요.",
-    "내 컴퓨터에 있는 음악을 배경음악으로 넣을 수 있어요.",
-    "음악 편집에서 곡마다 쓸 부분과 다음 곡으로 넘어가는 때를 정할 수 있어요."
+    "여행 장면으로 만드는 인트로 열한 가지를 넣었어요. \"제목 편집\"에서 \"따로 만든 첫 화면\"을 누르고 골라 보세요. 비행기 창문, 극장 예고편, 사진첩 넘기기 같은 것이 있어요.",
+    "제목 밑의 작은 글, 바탕의 밝기, 인트로에 나오는 장면을 바꿀 수 있어요.",
+    "제목의 테두리를 네모, 둥근 것, 없음으로 단순하게 하고, 제목이 움직이며 나오게 했어요."
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -11,9 +11,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.13.0.zip",
-    "sha256": "dbf177dbedd4d07334d673173c3c901e90ff02960587465462bdff59b87e6bee",
-    "size": 887980,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.14.0.zip",
+    "sha256": "87598a51b2419a63c41ee70af3da29147233ffebfa023c0b5235d5d50e4bfabb",
+    "size": 500008,
     "base": "1.1.0"
   }
 }
