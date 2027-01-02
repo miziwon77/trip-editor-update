@@ -1,9 +1,7 @@
 {
-  "version": "1.10.0",
+  "version": "1.11.0",
   "notes": [
-    "색 칸에 색감(LUT) 14가지가 생겼어요. 가지고 있는 .cube 파일도 불러올 수 있어요.",
-    "칸마다 원래대로 단추가 생겼고, 막대를 두 번 누르면 처음 값으로 돌아가요.",
-    "미리보기의 자막을 마우스로 끌어 원하는 자리에 놓을 수 있어요."
+    "글씨와 단추를 키우고, 빠진 장면을 바로 볼 수 있어요. 휠을 굴려도 값이 바뀌지 않고, 컷을 빼면 바로 되돌릴 수 있어요."
   ],
   "setup": {
     "url": "https://github.com/miziwon77/trip-editor-update/releases/download/v1.1.0/TripEditor-Setup-1.1.0.exe",
@@ -11,9 +9,9 @@
     "size": 154150523
   },
   "code": {
-    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.10.0.zip",
-    "sha256": "3d2189298f5c9ee242f6cc2f6b96e25242bdafaf38d412b6b570e78b8bdef270",
-    "size": 362267,
+    "url": "https://raw.githubusercontent.com/miziwon77/trip-editor-update/main/code/TripEditor-code-1.11.0.zip",
+    "sha256": "294730f280f34180bc28d1c91adde20987af4f46b7096b49dea0b49c8eb43f08",
+    "size": 366104,
     "base": "1.1.0"
   }
 }
